@@ -1,0 +1,4 @@
+[    1626ms] [ERROR] Refused to apply style from 'https://testautomationpractice.blogspot.com/resources/demos/style.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://testautomationpractice.blogspot.com/:968
+[    2282ms] [ERROR] Refused to apply style from 'https://testautomationpractice.blogspot.com/resources/demos/style.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://testautomationpractice.blogspot.com/:1824
+[    3260ms] [ERROR] Refused to apply style from 'https://testautomationpractice.blogspot.com/resources/demos/style.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://testautomationpractice.blogspot.com/:1864
+[   24446ms] [WARNING] The specified value "05/15/2026" does not conform to the required format, "yyyy-MM-dd". @ :7143
